@@ -329,7 +329,7 @@ class EnhancedRagApiHandler(http.server.BaseHTTPRequestHandler):
                 "message": f"Indexing started for {len(file_paths)} file(s)",
                 "session_id": session_id,
                 "status": "started",
-                "progress_stream_url": f"http://localhost:8001/stream?session_id={session_id}"
+                "progress_stream_url": f"https://chatbot.staging.nascenia.com/rag/stream?session_id={session_id}"
             })
             
         except json.JSONDecodeError:

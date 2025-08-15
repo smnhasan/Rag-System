@@ -184,7 +184,7 @@ class AdvancedRagApiHandler(http.server.BaseHTTPRequestHandler):
             if session_id:
                 try:
                     # Check if this is the first message by calling the backend server
-                    backend_url = f"http://localhost:8000/sessions/{session_id}"
+                    backend_url = f"https://chatbot.staging.nascenia.com/backend/sessions/{session_id}"
                     session_resp = requests.get(backend_url)
                     if session_resp.status_code == 200:
                         session_data = session_resp.json()
@@ -343,7 +343,7 @@ class AdvancedRagApiHandler(http.server.BaseHTTPRequestHandler):
             if session_id:
                 try:
                     # Check if this is the first message by calling the backend server
-                    backend_url = f"http://localhost:8000/sessions/{session_id}"
+                    backend_url = f"https://chatbot.staging.nascenia.com/backend/sessions/{session_id}"
                     session_resp = requests.get(backend_url)
                     if session_resp.status_code == 200:
                         session_data = session_resp.json()
