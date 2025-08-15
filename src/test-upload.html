@@ -35,7 +35,7 @@
             formData.append('file_0', file);
             
             try {
-                const response = await fetch('http://localhost:8000/sessions/4b545007-f13f-4bc8-be69-3f0633645e52/upload', {
+                const response = await fetch('https://chatbot.staging.nascenia.com/backend/sessions/4b545007-f13f-4bc8-be69-3f0633645e52/upload', {
                     method: 'POST',
                     body: formData
                 });
